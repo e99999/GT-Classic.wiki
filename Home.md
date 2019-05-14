@@ -1,6 +1,4 @@
-# GT-Classic
-
-![](https://imgur.com/eh53Lkn)
+![GT-Classic](https://imgur.com/eh53Lkn)
 
 # Welcome to the GT-Classic Wiki!
 
