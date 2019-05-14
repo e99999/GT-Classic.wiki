@@ -1,9 +1,8 @@
 # Welcome to the GT-Classic Wiki!
 
-***
-
 ![GT-Classic](https://imgur.com/eh53Lkn.png)
 
+***
 # What is GT-Classic?
 GT-Classic is a mix of both previous GregTech versions and custom features, neatly arranged into an addon for IC2 Classic for MC 1.12.2. The goal of this mod is create a crossroads where both newbies and veteran GT players can have a meaningful and unencumbered experience, while expanding the technological potential of other mods. Obviously, an addon of this magnitude requires some form of documentation, hence why we created this wiki.
 
