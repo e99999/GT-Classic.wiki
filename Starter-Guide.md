@@ -9,7 +9,8 @@ All points covered in this guide should be doable with only **IC2-Classic** & **
 
 ***
 
-# Part 1 - The flint age.
+# Part 1
+## The flint age.
 Honestly, this isn't too much different from your normal IC2-Classic experience. Punch wood,
 
 
