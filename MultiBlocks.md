@@ -7,7 +7,7 @@ This section of the Wiki is **highly** Work-in-Progress, as most MultiBlocks are
 
 ***
 ## Bloomery
-![](https://i.imgur.com/USdF7Vt.png?1)
+![](https://i.imgur.com/NQuyNkZ.png?1)
 
 The Bloomery is one of the most-important MultiBlocks you'll be using in the earlygame. You need it to produce Refined Iron and alloys like Brass, Bronze or even Bismuth Bronze.
 To construct it, you require:
