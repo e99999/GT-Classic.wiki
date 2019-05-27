@@ -15,4 +15,6 @@ To construct it, you require:
 * 1x Iron Trapdoor (plus a way of opening it)
 * 30x Bricks (Block)
 
+To use it, **drop** the items you wish to process (look in JEI for recipes) into the **center** of the Bloomery, and use a **Flint and Steel**, **Matches** or another fire source to ignite the controller and start the processing.
+This will usually not take long - Once it's done, open up the trapdoor if needed, and mine the **metal bloom** with a **pickaxe**. Your finished ingots and slag will drop from it, and you can find **Dark Ash** in the **Bloomery Controller**.
 ***
