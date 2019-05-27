@@ -1,4 +1,4 @@
-### Welcome to the GT-Classic Guide about the single-block Machines!
+### Welcome to the Guide about GT-Classic's general machines and utilities!
 ***
 ## Notice:
 This section of the Wiki is **highly** Work-in-Progress, as most SBMs are still in their early stages and/or being updated. Don't expect
