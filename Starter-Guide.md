@@ -1,4 +1,4 @@
-### Welcome to the GT-Classic Starter Guide
+### Welcome to the GT-Classic Starter Guide - The place where noobs and veterans unite to gain KNOWLEDGE.
 ***
 # Notice:
 It is expected that you know the basics of vanilla/modded MC (especially IC2-Classic) before diving into GT-Classic.
@@ -23,6 +23,7 @@ This is where you find common ores like Tetrahedrite / Malachite (Copper), Cassi
 
 Once you got a good amount of ores in your storage, you can begin processing your ores. You can smelt _most_ ores that were previously mentioned right into nuggets/ingots via the furnace, although not all will work.
 
+***
 
 # Part 2 - Early Machines, and how to use them
 
@@ -36,3 +37,5 @@ The latter is one of the most important multiblocks for your early base. Once yo
 
 Once you got 2 ingots, make a **Mortar** - it allows you to pulverize your ores to gain additional outputs from them, in the form of **small dusts**.
 Combine the small dusts into full ones, and click them on a filled Cauldron to wash them. You will gain additional outputs, which are neeeded for later materials and parts.
+
+***
