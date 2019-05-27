@@ -25,3 +25,7 @@ Another simple block - Just fill it with water (f.E. with a bucket), and **click
 Usage examples:
 * Sphalerite -> Zinc, Germanium
 * Tantalite -> Tantalum, Niobium
+
+For more examples, use **JEI**
+
+***
