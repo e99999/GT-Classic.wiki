@@ -1,4 +1,4 @@
-### Welcome to the GT-Classic Guide about general mod mechanics (and multiblocks)!
+### Welcome to the GT-Classic Guide about general machines and multiblocks!
 ***
 ## Notice:
 This section of the Wiki is **highly** Work-in-Progress, as most SBMs and MBs are still in their early stages and/or being updated. Don't expect
