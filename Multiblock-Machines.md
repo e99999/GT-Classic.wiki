@@ -27,5 +27,18 @@ Structure:
 Power:
 * Generates 25000000 per lightning strike
 * Outputs 8192 Eu/t
+***
 
+## Fusion Computer
+![](https://i.imgur.com/7mG18wu.png)
+
+The Fusion Computer, is a part of the wiki I have not created yet 😅 . I am currently redoing end game fusion to make it something beyond just the usual old boring plasma stuff. At the moment this machines uses are to unlock IC2 Classic UU-Plasma ,and another route for obtaining Iridium via elemental fusion.
+
+Structure:
+* 24 Fusion Coils
+* Fusion Computer Controller
+
+Power:
+* Accepts 32784 Eu/t
+* Uses 8196EU Eu/t
 ***
