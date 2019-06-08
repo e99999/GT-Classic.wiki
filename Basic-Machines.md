@@ -8,3 +8,10 @@ The Industrial Centrifuge is used to separate individual components from items. 
 * Accepts 32 Eu/t
 * Uses 16 Eu/t
 ***
+## Electric Translocator
+![](https://i.imgur.com/n8w3R2u.png)
+
+The Electric Translocator is a utility block, it can pull in items from the back and transport them out of the front using no energy. It can also conduct energy to machines. It is not fully finished and is missing a filter.
+* Conducts 32 Eu/t
+* Same Cable Loss as Insulated Copper Cable
+***
