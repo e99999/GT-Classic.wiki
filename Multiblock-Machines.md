@@ -4,7 +4,7 @@
 ## Blast Furnace
 ![](https://i.imgur.com/f9RcN7k.png)
 
-The Blast Furnace is your first key GregTech Classic multiblock, it allows for the smelting of high heat metals and mixing of others. The shape is seen above, a completely solid 3x4x3 with the controller centered in the bottom middle. It can be powered through any casing once the structure is complete.
+The Blast Furnace is your first key GregTech Classic multiblock, it allows for the smelting of high heat metals and mixing of others. The shape is seen above, a completely solid 3x4x3 with the controller centered in the bottom middle. It can be powered through any casing once the structure is complete. It is a single stage, unlike the GT2 blast version which looks similar.
 
 Structure:
 * 35 Reinforced Casings
