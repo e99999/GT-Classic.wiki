@@ -1,20 +1,12 @@
-### Welcome to the Guide about GT-Classic's Multi-Block Machines!
-***
-## Notice:
-This section of the Wiki is **highly** Work-in-Progress, as most MultiBlocks are still in their early stages and/or being updated. Don't expect
-
-**Important: Please, use NEI and/or JEI for recipe information!**
+### GregTech Classic Multiblock Machines
 
 ***
-## Bloomery
-![](https://i.imgur.com/NQuyNkZ.png?1)
+## Blast Furnace
+![](https://i.imgur.com/VZZ4vn9.png)
 
-The Bloomery is one of the most-important MultiBlocks you'll be using in the earlygame. You need it to produce Refined Iron and alloys like Brass, Bronze or even Bismuth Bronze.
-To construct it, you require:
-* 1x Bloomery Controller
-* 1x Iron Trapdoor (plus a way of opening it)
-* 30x Bricks (Block)
+The Blast Furnace is your first key GregTech Classic multiblock, it allows for the smelting of high heat metals and mixing of others. The shape is seen above, a completely solid 3x4x3 with the controller centered in the bottom middle. It can be powered through any casing once the structure is complete.
+To construct it, you will require:
+* 35 Reinforced Casings
+* MV Power
 
-To use it, **drop** the items you wish to process (look in JEI for recipes) into the **center** of the Bloomery, and use a **Flint and Steel**, **Matches** or another fire source to ignite the controller and start the processing.
-This will usually not take long - Once it's done, open up the trapdoor if needed, and mine the **metal bloom** with a **pickaxe**. Your finished ingots and slag will drop from it, and you can find **Dark Ash** in the **Bloomery Controller**.
 ***
