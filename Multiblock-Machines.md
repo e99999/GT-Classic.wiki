@@ -11,8 +11,8 @@ Structure:
 * Blast Furnace Controller
 
 Power:
-* Accepts 128EU Eu/t
-* Uses 120EU Eu/t
+* Accepts 128 Eu/t
+* Uses 120 Eu/t
 ***
 
 ## Lightning Rod
