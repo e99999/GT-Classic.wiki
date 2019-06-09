@@ -11,7 +11,7 @@
 ## Computer Cube
 ![](https://i.imgur.com/wJG5C4b.png)
 
-Template Text.
+Bottom Text.
 ***
 ## Industrial Centrifuge
 ![](https://i.imgur.com/RV4PLos.png)
@@ -56,19 +56,19 @@ It is used to detect all players in a radius. It is able to operate over an 8-bl
 ## QESU
 ![](https://i.imgur.com/Akni4Z6.png)
 
-Template Text.
+[Work in Progress]
 * Accepts 2048 Eu/t
 * Stores XX Eu/t
 ***
 ## Basic Worktable
 ![](https://i.imgur.com/eks3M6g.png)
 
-Template Text.
+Bottom Text.
 ***
 ## Cabinet
 ![](https://i.imgur.com/GQvgrmg.png)
 
-Template Text.
+Only for the most cultured and well read storage enthusiast who truly demands the highest quality of storage. The Cabinet represents the pinnacle of chest progression. Nothing will tell others that yeah you've "made it" like a GregTech Classic Cabinet ™️ 
 ***
 ## Electric Translocator
 ![](https://i.imgur.com/n8w3R2u.png)
