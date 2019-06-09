@@ -37,12 +37,12 @@ The Industrial Centrifuge is used to separate individual components from items. 
 ## Quantum Chest
 ![](https://i.imgur.com/dYIK7M9.png)
 
-Template Text.
+Stores approximately 2 billion of any single item. It does not require power of any sort to operate.
 ***
 ## Player Detector
 ![](https://i.imgur.com/WGdLKeL.png)
 
-Template Text.
+It is used to detect all players in a radius. It is able to operate over an 8-block radius, or 32 blocks if it is provided with 1 EU/t.
 * Accepts 32 Eu/t
 * Uses 0-1 Eu/t
 ***
