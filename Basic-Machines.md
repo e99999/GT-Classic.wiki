@@ -22,6 +22,58 @@ The Industrial Centrifuge is used to separate individual components from items. 
 * Accepts 32 Eu/t
 * Uses 16 Eu/t
 ***
+## Matter Fabricator
+![](https://i.imgur.com/vWxQjMj.png)
+
+Template Text.
+* Accepts XX Eu/t
+* Uses XX Eu/t
+***
+## UU-Matter Assembler
+![](https://i.imgur.com/xk6eWeZ.png)
+
+Template Text.
+* Accepts XX Eu/t
+* Uses XX Eu/t
+***
+## Quantum Chest
+![](https://i.imgur.com/dYIK7M9.png)
+
+Template Text.
+* Accepts XX Eu/t
+* Uses XX Eu/t
+***
+## Player Detector
+![](https://i.imgur.com/WGdLKeL.png)
+
+Template Text.
+* Accepts XX Eu/t
+* Uses XX Eu/t
+***
+## IDSU
+![](https://i.imgur.com/OI8DAGQ.png)
+
+Template Text.
+* Accepts XX Eu/t
+* Uses XX Eu/t
+***
+## QESU
+![](https://i.imgur.com/Akni4Z6.png)
+
+Template Text.
+* Accepts XX Eu/t
+* Uses XX Eu/t
+***
+## Basic Worktable
+![](https://i.imgur.com/eks3M6g.png)
+
+Template Text.
+***
+## Cabinet
+![](https://i.imgur.com/GQvgrmg.png)
+
+Template Text.
+***
 ## Electric Translocator
 ![](https://i.imgur.com/n8w3R2u.png)
 
