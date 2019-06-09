@@ -4,16 +4,14 @@
 ## Charge-O-Mat
 ![](https://i.imgur.com/ROEwE1b.png)
 
-Template Text.
-* Accepts XX Eu/t
-* Uses XX Eu/t
+[Work in Progress]
+* Accepts 2048 Eu/t
+* Stores XX Eu/t
 ***
 ## Computer Cube
 ![](https://i.imgur.com/wJG5C4b.png)
 
 Template Text.
-* Accepts XX Eu/t
-* Uses XX Eu/t
 ***
 ## Industrial Centrifuge
 ![](https://i.imgur.com/RV4PLos.png)
@@ -25,44 +23,42 @@ The Industrial Centrifuge is used to separate individual components from items. 
 ## Matter Fabricator
 ![](https://i.imgur.com/vWxQjMj.png)
 
-Template Text.
-* Accepts XX Eu/t
+[Work in Progress]
+* Accepts 2048 Eu/t
 * Uses XX Eu/t
 ***
 ## UU-Matter Assembler
 ![](https://i.imgur.com/xk6eWeZ.png)
 
-Template Text.
-* Accepts XX Eu/t
+[Work in Progress]
+* Accepts 2048 Eu/t
 * Uses XX Eu/t
 ***
 ## Quantum Chest
 ![](https://i.imgur.com/dYIK7M9.png)
 
 Template Text.
-* Accepts XX Eu/t
-* Uses XX Eu/t
 ***
 ## Player Detector
 ![](https://i.imgur.com/WGdLKeL.png)
 
 Template Text.
-* Accepts XX Eu/t
-* Uses XX Eu/t
+* Accepts 32 Eu/t
+* Uses 0-1 Eu/t
 ***
 ## IDSU
 ![](https://i.imgur.com/OI8DAGQ.png)
 
-Template Text.
-* Accepts XX Eu/t
-* Uses XX Eu/t
+[Work in Progress]
+* Accepts 2048 Eu/t
+* Stores XX Eu/t
 ***
 ## QESU
 ![](https://i.imgur.com/Akni4Z6.png)
 
 Template Text.
-* Accepts XX Eu/t
-* Uses XX Eu/t
+* Accepts 2048 Eu/t
+* Stores XX Eu/t
 ***
 ## Basic Worktable
 ![](https://i.imgur.com/eks3M6g.png)
