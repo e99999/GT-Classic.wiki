@@ -1,6 +1,20 @@
 ### GregTech Classic Machines
 ***
 
+## Charge-O-Mat
+![](https://i.imgur.com/ROEwE1b.png)
+
+Template Text.
+* Accepts XX Eu/t
+* Uses XX Eu/t
+***
+## Computer Cube
+![](https://i.imgur.com/wJG5C4b.png)
+
+Template Text.
+* Accepts XX Eu/t
+* Uses XX Eu/t
+***
 ## Industrial Centrifuge
 ![](https://i.imgur.com/RV4PLos.png)
 
