@@ -18,7 +18,7 @@ Power:
 ## Lightning Rod
 ![](https://i.imgur.com/zf14gkO.png)
 
-The Lightning Rod is a Generator which generates EU from lightning. One lightning bolt is instantly converted into 25 million EU, which is emitted at 8,192 EU/t. To increase the chance of a lightning bolt striking, place more Iron Fences on top of the rod. The more fences that are placed above it, the more lightning that will hit the rod. Note hereby that only fences directly above the rod are counted as part of the lightning rod, so building a net of fences won't work. The fences also have to be connected directly to the rod itself.
+The Lightning Rod is a Generator which generates EU from lightning. One lightning bolt is instantly converted into 25 million EU, which is emitted at 8,192 EU/t. To increase the chance of a lightning bolt striking, place more Iron Fences on top of the rod. The more fences that are placed above it, the more lightning that will hit the rod. Only fences directly above the rod are counted as part of the lightning rod, so building a net of fences won't work. The fences also have to be connected directly to the rod itself.
 
 Structure:
 * 8 Iron Fences Minimum, 255 Maximium
