@@ -58,7 +58,7 @@ It is used to detect all players in a radius. It is able to operate over an 8-bl
 ## Basic Worktable
 ![](https://i.imgur.com/eks3M6g.png)
 
-Bottom Text.
+[Work in Progress]
 ***
 ## Cabinet
 ![](https://i.imgur.com/GQvgrmg.png)
