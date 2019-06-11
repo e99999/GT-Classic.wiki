@@ -68,7 +68,7 @@ Only for the most cultured and well read storage enthusiast who truly demands th
 ## Quantum Chest
 ![](https://i.imgur.com/dYIK7M9.png)
 
-Stores approximately 2 billion of any single item. It does not require power of any sort to operate. Clicking any of the sides will attempt to insert items into the chest, while sneaking will attempt to retrieve them.
+Stores approximately 2 billion of any single item. It does not require power of any sort to operate. Clicking any of the sides will attempt to insert items into the chest, while sneaking will attempt to retrieve them. Also keeps its inventory when harvested.
 ***
 ## Electric Translocator
 ![](https://i.imgur.com/n8w3R2u.png)
