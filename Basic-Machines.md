@@ -34,11 +34,6 @@ The Industrial Centrifuge is used to separate individual components from items. 
 * Accepts 2048 Eu/t
 * Uses XX Eu/t
 ***
-## Quantum Chest
-![](https://i.imgur.com/dYIK7M9.png)
-
-Stores approximately 2 billion of any single item. It does not require power of any sort to operate.
-***
 ## Player Detector
 ![](https://i.imgur.com/WGdLKeL.png)
 
@@ -70,10 +65,29 @@ Bottom Text.
 
 Only for the most cultured and well read storage enthusiast who truly demands the highest quality of storage. The Cabinet represents the pinnacle of chest progression. Nothing will tell others that yeah you've "made it" like a GregTech Classic Cabinet ™️ 
 ***
+## Quantum Chest
+![](https://i.imgur.com/dYIK7M9.png)
+
+Stores approximately 2 billion of any single item. It does not require power of any sort to operate. Clicking any of the sides will attempt to insert items into the chest, while sneaking will attempt to retrieve them.
+***
 ## Electric Translocator
 ![](https://i.imgur.com/n8w3R2u.png)
 
-The Electric Translocator is a utility block, it can pull in items from the back (green) and transport them out of the front using no energy (red). It can also conduct energy to machines. It is not fully finished and is missing filter and upgrade slots.
+[Work in Progress]
+* Conducts 32 Eu/t
+* Same Cable Loss as Insulated Copper Cable
+***
+## Large Electric Buffer
+![](https://i.imgur.com/QtBcUGB.png)
+
+Machine input buffer with 27 available slots, will automatically try to push items out of the front into inventories at no power cost. Has a togglable button for passing power out of the front.
+* Conducts 32 Eu/t
+* Same Cable Loss as Insulated Copper Cable
+***
+## Small Electric Buffer
+![](https://i.imgur.com/DdGoScE.png)
+
+Machine input buffer with a single slot, will automatically try to push items out of the front into inventories at no power cost. Has a togglable button for passing power out of the front.
 * Conducts 32 Eu/t
 * Same Cable Loss as Insulated Copper Cable
 ***
