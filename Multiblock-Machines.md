@@ -39,6 +39,7 @@ Structure:
 * Fusion Computer Controller
 
 Power:
+* Can only be powered through the coils!
 * Accepts 32784 Eu/t
 * Uses 8196EU Eu/t
 ***
