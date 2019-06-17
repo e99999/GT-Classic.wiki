@@ -24,7 +24,7 @@ The Industrial Centrifuge is used to separate individual components from items. 
 ![](https://i.imgur.com/vWxQjMj.png)
 
 [Work in Progress]
-* Accepts 2048 Eu/t
+* Accepts 131072 Eu/t
 * Uses XX Eu/t
 ***
 ## UU-Matter Assembler
@@ -41,15 +41,15 @@ It is used to detect all players in a radius. It is able to operate over an 8-bl
 * Accepts 32 Eu/t
 * Uses 0-1 Eu/t
 ***
-## IDSU
-![](https://i.imgur.com/OI8DAGQ.png)
+## AESU
+![](https://i.imgur.com/Akni4Z6.png)
 
 [Work in Progress]
 * Accepts 2048 Eu/t
 * Stores XX Eu/t
 ***
-## QESU
-![](https://i.imgur.com/Akni4Z6.png)
+## IDSU
+![](https://i.imgur.com/OI8DAGQ.png)
 
 [Work in Progress]
 * Accepts 2048 Eu/t
