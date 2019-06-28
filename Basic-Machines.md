@@ -4,9 +4,9 @@
 ## Charge-O-Mat
 ![](https://i.imgur.com/ROEwE1b.png)
 
-[Work in Progress]
+Charge-O-Mat charges all items, Tier-4 or lower. It can also charge your armor within a 5 block radius. Redstone switches it into Decharge mods, draining batteries instead of charging them and outputting EU instead of accepting it. Decharge mode also disables wireless charging
 * Accepts 2048 Eu/t
-* Stores XX Eu/t
+* Stores 10000000 Eu
 ***
 ## Computer Cube
 ![](https://i.imgur.com/wJG5C4b.png)
