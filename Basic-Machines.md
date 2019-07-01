@@ -44,9 +44,9 @@ It is used to detect all players in a radius. It is able to operate over an 8-bl
 ## AESU
 ![](https://i.imgur.com/Akni4Z6.png)
 
-[Work in Progress]
+The AESU can store up to 100 million EU, which is ten times the storage capacity of the MFSU. The output is fully adjustable from 0 EU/t all the way up to 2,048 EU/t and will take power input up to 2,048 EU/t.
 * Accepts 2048 Eu/t
-* Stores XX Eu/t
+* Stores 100000000 Eu/t
 ***
 ## IDSU
 ![](https://i.imgur.com/OI8DAGQ.png)
