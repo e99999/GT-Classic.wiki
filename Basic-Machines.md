@@ -37,23 +37,23 @@ The Industrial Centrifuge is used to separate individual components from items. 
 ## Player Detector
 ![](https://i.imgur.com/WGdLKeL.png)
 
-It is used to detect all players in a radius. It is able to operate over an 8-block radius, or 32 blocks if it is provided with 1 EU/t.
+The Player Detector is used to detect various players in a radius. Being able to operate over an 8-block radius, or 32 blocks if it is provided with 1 EU/t. It has 3 modes deciding which group of players to detect: all players, block owner, or not the owner. The current mode can be viewed by the block owner via clicking with an open hand. You can cycle modes by sneaking and clicking with an open hand. 
 * Accepts 32 Eu/t
 * Uses 0-1 Eu/t
 ***
 ## AESU
 ![](https://i.imgur.com/Akni4Z6.png)
 
-The AESU can store up to 100 million EU, which is ten times the storage capacity of the MFSU. The output is fully adjustable from 0 EU/t all the way up to 2,048 EU/t and will take power input up to 2,048 EU/t.
+The Adjustable Energy Storage Unit can store up to 100 million EU, which is ten times the storage capacity of the MFSU. The output is fully adjustable from 0 EU/t all the way up to 2,048 EU/t and will take power input up to 2,048 EU/t.
 * Accepts 2048 Eu/t
 * Stores 100000000 Eu/t
 ***
 ## IDSU
 ![](https://i.imgur.com/OI8DAGQ.png)
 
-[Work in Progress]
+The Interdimensional Energy Storage Unit is the most advanced in the mod. It has a capacity of 400,000,000 EU. Unlike other EU storage devices, each IDSU links to other IDSUs, like an Ender Chest, but for EU. Be warned if all IDSUs of a player's are destroyed, the power is lost.
 * Accepts 2048 Eu/t
-* Stores XX Eu/t
+* Stores 400000000 Eu/t
 ***
 ## Basic Worktable
 ![](https://i.imgur.com/eks3M6g.png)
