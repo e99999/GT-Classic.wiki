@@ -23,9 +23,9 @@ The Industrial Centrifuge is used to separate individual components from items. 
 ## Matter Fabricator
 ![](https://i.imgur.com/vWxQjMj.png)
 
-[Work in Progress]
+The Matter Fabricator is the only way in GT Classic to create UU-matter as the IC2C Mass Fab has been disabled. UU-Matter takes 1 million EU to create and requires Ic2 or element scrap. This process works by taking the atomic mass of the element and equivalent cost of EU instantly from the Matter Fabricators internal Eu storage. It has virtually no power input limit and can be disabled via redstone automatically without upgrades.
 * Accepts 131072 Eu/t
-* Uses XX Eu/t
+* Uses variable amount 5000-100000 Eu/t per element
 ***
 ## UU-Matter Assembler
 ![](https://i.imgur.com/xk6eWeZ.png)
