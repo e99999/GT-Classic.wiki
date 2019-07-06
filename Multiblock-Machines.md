@@ -32,7 +32,7 @@ Power:
 ## Fusion Computer
 ![](https://i.imgur.com/7mG18wu.png)
 
-The Fusion Computer, is a part of the wiki I have not created yet 😅 . I am currently redoing end game fusion to make it something beyond just the usual old boring plasma stuff. At the moment this machines uses are to unlock IC2 Classic UU-Plasma ,and another route for obtaining Iridium via elemental fusion.
+As well as unlocking the IC2 UU-matter plasma, this machines allows fusion of any two elements for a variable cost defined by the output elements atomic mass. 
 
 Structure:
 * 24 Fusion Coils
