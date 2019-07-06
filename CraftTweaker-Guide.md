@@ -92,7 +92,7 @@ import mods.gtclassic.MatterFab;
 /*
  * Arguments: oinput, amplifier
  *   - IIngredient input   
- *   - int amplifier       - Basically how much better it is then regular scrap as a multiplier.
+ *   - int amplifier       - This value represents the Eu cost to consume the input, as well as its value as an amplifier
  */
 MatterFab.addRecipe(<minecraft:diamond>, 640000);
 ```
