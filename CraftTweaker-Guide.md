@@ -75,7 +75,7 @@ import mods.gtclassic.FusionComputer;
  *   - IIngredient input2    
  *   - int totalEu           - Must be greater then 0.
  */
-IndustrialCentrifuge.addRecipe(<minecraft:diamond>, <minecraft:dirt> * 64, <minecraft:grass> * 64, 640000);
+FusionComputer.addRecipe(<minecraft:diamond>, <minecraft:dirt> * 64, <minecraft:grass> * 64, 640000);
 ```
 ***
 ## Matter Fabricator
