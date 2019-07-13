@@ -43,3 +43,17 @@ Power:
 * Accepts 32784 Eu/t
 * Uses 8196EU Eu/t
 ***
+
+## LESU
+![](https://i.imgur.com/iu3fknE.png)
+
+Cool stuff
+
+Structure:
+* Up to 256 Lapotron Blocks
+* LESU Controller
+
+Power:
+* Accepts 512 Eu/t
+* Outputs 512 Eu/t
+***
