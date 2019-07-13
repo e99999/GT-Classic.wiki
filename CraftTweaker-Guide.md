@@ -62,7 +62,7 @@ BlastFurnace.addRecipe([<minecraft:stone:2>, <minecraft:stone:4>], [<minecraft:s
 ### Class
 
 ```java
-import mods.gtclassic.FusionComputer;
+import mods.gtclassic.FusionReactor;
 ```
 
 ### Method
@@ -75,7 +75,7 @@ import mods.gtclassic.FusionComputer;
  *   - IIngredient input2    
  *   - int totalEu           - Must be greater then 0.
  */
-FusionComputer.addRecipe(<minecraft:diamond>, <minecraft:dirt> * 64, <minecraft:grass> * 64, 640000);
+FusionReactor.addRecipe(<minecraft:diamond>, <minecraft:dirt> * 64, <minecraft:grass> * 64, 640000);
 ```
 ***
 ## Matter Fabricator
