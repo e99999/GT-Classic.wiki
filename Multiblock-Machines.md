@@ -29,14 +29,14 @@ Power:
 * Outputs 8192 Eu/t
 ***
 
-## Fusion Computer
+## Fusion Reactor
 ![](https://i.imgur.com/7mG18wu.png)
 
 As well as unlocking the IC2 UU-matter plasma, this machines allows fusion of any two elements for a variable cost defined by the output elements atomic mass. 
 
 Structure:
 * 24 Fusion Coils
-* Fusion Computer Controller
+* Fusion Reactor Controller
 
 Power:
 * Can only be powered through the coils!
