@@ -65,10 +65,22 @@ The Interdimensional Energy Storage Unit is the most advanced in the mod. It has
 
 Only for the most cultured and well read storage enthusiast who truly demands the highest quality of storage. The Cabinet represents the pinnacle of chest progression. Nothing will tell others that yeah you've "made it" like a GregTech Classic Cabinet ™️ 
 ***
+## Drum
+![](https://i.imgur.com/AcoSQV4.png)
+
+What to pair with your sleek and modern GregTech Classic Cabinet ™️ ? How about a GregTech Classic Drum ™️ .
+This bad boy can hold up to 32 buckets of any fluid, and can be clicked with a fluid container to fill or empty it.
+How could this get any better you ask? Its portable!!! Because no one likes BuildCraft Shards.
+***
 ## Quantum Chest
-![](https://i.imgur.com/dYIK7M9.png)
+![](https://i.imgur.com/JA25sXt.png)
 
 Stores approximately 2 billion of any single item. It does not require power of any sort to operate. Clicking any of the sides will attempt to insert items into the chest, while sneaking will attempt to retrieve them. Also keeps its inventory when harvested.
+***
+## Quantum Tank
+![](https://i.imgur.com/dYIK7M9.png)
+
+Stores 488.28125 chunks of fluid with internal canning/uncanning of fluid containers. Like the Quantum Chest it has no power cost. Also keeps its fluids when harvested.
 ***
 ## Electric Translocator
 ![](https://i.imgur.com/n8w3R2u.png)
@@ -88,6 +100,14 @@ Machine input buffer with 27 available slots, will automatically try to push ite
 ![](https://i.imgur.com/DdGoScE.png)
 
 Machine input buffer with a single slot, will automatically try to push items out of the front into inventories at no power cost. Has a togglable button for passing power out of the front.
+* Conducts 32 Eu/t
+* Same Cable Loss as Insulated Copper Cable
+***
+## Electric Fluid Buffer
+![](https://i.imgur.com/76XKYE8.png)
+
+Fluid buffer with canning/uncanning capability, will automatically try to push fluids out of the front into tanks at no power cost. Has a togglable button for passing power out of the front.
+* Holds 16000mB
 * Conducts 32 Eu/t
 * Same Cable Loss as Insulated Copper Cable
 ***
