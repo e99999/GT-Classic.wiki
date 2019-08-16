@@ -1,6 +1,6 @@
 # Welcome to the GT-Classic Wiki!
 
-![GT-Classic](https://i.imgur.com/DTFbDZ8.jpg)
+![GT-Classic](https://i.imgur.com/kHuGyap.png)
 
 ***
 # What is GT-Classic?
