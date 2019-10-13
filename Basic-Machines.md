@@ -58,7 +58,7 @@ The Interdimensional Energy Storage Unit is the most advanced in the mod. It has
 ## Basic Worktable
 ![](https://i.imgur.com/eks3M6g.png)
 
-[Work in Progress]
+Simple crafting table with the ability to save its crafting inventory when closed, 4x4 slots on the left allow for storing additional materials.
 ***
 ## Cabinet
 ![](https://i.imgur.com/GQvgrmg.png)
