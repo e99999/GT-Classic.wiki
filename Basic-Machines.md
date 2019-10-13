@@ -85,7 +85,7 @@ Stores 488.28125 chunks of fluid with internal canning/uncanning of fluid contai
 ## Electric Translocator
 ![](https://i.imgur.com/n8w3R2u.png)
 
-[Work in Progress]
+Used to transfer items. It can store up to 9 "fake" items. When items that are filtered appear in the inventory at the green side they are transported to the inventory or pipe to the red side. This block has no internal inventory and simply moves items from behind it to whatever inventory is in front of it.
 * Conducts 32 Eu/t
 * Same Cable Loss as Insulated Copper Cable
 ***
