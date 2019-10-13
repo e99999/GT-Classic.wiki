@@ -61,6 +61,20 @@ The Player Detector is used to detect various players in a radius. Being able to
 [Text Coming Soon]
 * Generates 128 Eu/t
 ***
+## Magic Energy Converter
+![](https://i.imgur.com/KwUNOx1.png)
+
+[Text Coming Soon]
+* Generates Variable Eu/t
+* Outputs 24 Eu/t
+***
+## Magic Energy Absorber
+![](https://i.imgur.com/KiRPUWc.png)
+
+[Text Coming Soon]
+* Generates Variable Eu/t
+* Outputs 128 Eu/t
+***
 ## AESU
 ![](https://i.imgur.com/Akni4Z6.png)
 
