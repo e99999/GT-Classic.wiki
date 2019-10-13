@@ -86,8 +86,22 @@ The Adjustable Energy Storage Unit can store up to 100 million EU, which is ten 
 ![](https://i.imgur.com/OI8DAGQ.png)
 
 The Interdimensional Energy Storage Unit is the most advanced in the mod. It has a capacity of 400,000,000 EU. Unlike other EU storage devices, each IDSU links to other IDSUs, like an Ender Chest, but for EU. Be warned if all IDSUs of a player's are destroyed, the power is lost.
-* Accepts 2048 Eu/t
+* Accepts 8192 Eu/t
 * Stores 400000000 Eu/t
+***
+## Supercondensator
+![](https://i.imgur.com/aJZylO2.png)
+
+[Text Coming Soon]
+* Accepts 134217728 Eu/t
+* Outputs 8192 x 4 Eu/t
+***
+## Superconductor Cable
+![](https://i.imgur.com/XixVLI4.png)
+
+[Text Coming Soon]
+* Transfers 134217728 Eu/t
+* Loses 0.001 Eu per block
 ***
 ## Basic Worktable
 ![](https://i.imgur.com/eks3M6g.png)
