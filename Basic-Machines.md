@@ -30,9 +30,9 @@ The Matter Fabricator is the only way in GT Classic to create UU-matter as the I
 ## UU-Matter Assembler
 ![](https://i.imgur.com/xk6eWeZ.png)
 
-[Work in Progress]
-* Accepts 2048 Eu/t
-* Uses XX Eu/t
+The UUM Assembler has been updated since older GT's, instead of being an autocrafter for UU it is now a hybrid crafter/scanner/replicator. The bottom center slot is used for scanning valid items, clicking on that item in the 3x3 grid will set the targeted output. If it has enough power and UU-matter stored (3456 UU maximum) it will replicate the targeted item to the output slot. This tile also has the ability to store its recipes/energy/uu on the go when broken.
+* Accepts 512 Eu/t
+* Uses 50 Eu per craft
 ***
 ## Player Detector
 ![](https://i.imgur.com/WGdLKeL.png)
