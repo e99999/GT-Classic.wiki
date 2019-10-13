@@ -34,6 +34,13 @@ The UUM Assembler has been updated since older GT's, instead of being an autocra
 * Accepts 512 Eu/t
 * Uses 50 Eu per craft
 ***
+## Echotron
+![](https://i.imgur.com/29RVFUq.png)
+
+[Text Coming Soon]
+* Accepts 32 Eu/t
+* Uses 4 Eu per ping
+***
 ## Player Detector
 ![](https://i.imgur.com/WGdLKeL.png)
 
