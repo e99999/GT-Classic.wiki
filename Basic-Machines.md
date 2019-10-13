@@ -48,6 +48,13 @@ The Player Detector is used to detect various players in a radius. Being able to
 * Accepts 32 Eu/t
 * Uses 0-1 Eu/t
 ***
+## Mob Repellator
+![](https://i.imgur.com/rlzoqYB.png)
+
+[Text Coming Soon]
+* Accepts 32 Eu/t
+* Uses 0-4 Eu/t
+***
 ## AESU
 ![](https://i.imgur.com/Akni4Z6.png)
 
