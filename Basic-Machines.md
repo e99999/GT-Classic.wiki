@@ -55,6 +55,12 @@ The Player Detector is used to detect various players in a radius. Being able to
 * Accepts 32 Eu/t
 * Uses 0-4 Eu/t
 ***
+## Dragon Egg Energy Siphon
+![](https://i.imgur.com/94zGX8Y.png)
+
+[Text Coming Soon]
+* Generates 128 Eu/t
+***
 ## AESU
 ![](https://i.imgur.com/Akni4Z6.png)
 
