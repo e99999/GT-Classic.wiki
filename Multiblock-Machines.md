@@ -18,16 +18,16 @@ Power:
 ## Fusion Reactor
 ![](https://i.imgur.com/7mG18wu.png)
 
-As well as unlocking the IC2 UU-matter plasma, this machines allows fusion of any two elements for a variable cost defined by the output elements atomic mass. 
+As well as unlocking the IC2 UU-matter plasma, this machines allows fusion of any two elements for a variable cost defined by the output elements atomic mass. Each recipe operation reclaims some of the energy violently exerted to fuse the elements, at roughly a 5% return.
 
 Structure:
 * 24 Fusion Coils
 * Fusion Reactor Controller
 
 Power:
-* Can only be powered through the coils!
-* Accepts 32784 Eu/t
-* Uses 8196EU Eu/t
+* Power Input: Up, Down, Left Right
+* Power Output: Front or Back
+* Accepts 8192 Eu/t
 ***
 
 ## LESU
