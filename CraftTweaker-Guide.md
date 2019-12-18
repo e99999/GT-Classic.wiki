@@ -36,27 +36,6 @@ IndustrialCentrifuge.addCellRecipe([<minecraft:diamond_block>, <minecraft:diamon
 IndustrialCentrifuge.addCellRecipe([<minecraft:diamond_block>, <minecraft:diamond>], <minecraft:dirt> * 64);
 ```
 ***
-## Blast Furnace
-
-### Class
-
-```java
-import mods.gtclassic.BlastFurnace;
-```
-
-### Method
-
-```java
-/*
- * Arguments: output, input1, input2, totalEu
- *   - IItemStack[] output
- *   - IIngredient[] input1  - Must not have any more then 4 inputs.
- *   - int totalEu           - Can be omitted-will default to 12000 if so. Also must be greater then 0
- */
-BlastFurnace.addRecipe([<minecraft:stone:2>, <minecraft:stone:4>], [<minecraft:stone:1>, <minecraft:stone:3>, <minecraft:stone>], 36000);
-BlastFurnace.addRecipe([<minecraft:stone:2>, <minecraft:stone:4>], [<minecraft:stone:1>, <minecraft:stone:3>, <minecraft:stone>]);
-```
-***
 ## Fusion Reactor
 
 ### Class
@@ -90,7 +69,7 @@ import mods.gtclassic.MatterFab;
 
 ```java
 /*
- * Arguments: oinput, amplifier
+ * Arguments: input, amplifier
  *   - IIngredient input   
  *   - int amplifier       - This value represents the Eu cost to consume the input, as well as its value as an amplifier
  */
