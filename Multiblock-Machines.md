@@ -18,7 +18,7 @@ Power:
 ## Fusion Reactor
 ![](https://i.imgur.com/7mG18wu.png)
 
-As well as unlocking the IC2 UU-matter plasma, this machines allows fusion of any two elements for a variable cost defined by the output elements atomic mass. Each recipe operation reclaims some of the energy violently exerted to fuse the elements, at roughly a 5% return.
+As well as unlocking the IC2 UU-matter plasma, this machines allows fusion of any two elements for a variable cost defined by the output elements atomic mass. Fusing matter to create Helium will create excess energy greater than what was required in the recipe by many orders of magnitude.
 
 Structure:
 * 24 Fusion Coils
