@@ -40,6 +40,6 @@ Structure:
 * LESU Controller
 
 Power:
-* Accepts 512 Eu/t
+* Accepts 32 Eu/t
 * Outputs 512 Eu/t
 ***
